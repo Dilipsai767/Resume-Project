@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Face Monitoring</title>
+</head>
+<body>
+
+<h2>AI Interview Monitoring</h2>
+<video id="video" width="600" autoplay></video>
+<canvas id="canvas" style="display:none;"></canvas>
+
+<script>
+navigator.mediaDevices.getUserMedia({ video: true })
+.then(stream => {
+    document.getElementById('video').srcObject = stream;
+})
+.catch(err => alert("Camera access denied!"));
+</script>
+
+</body>
+</html>
+monitor.html
